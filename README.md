@@ -1,4 +1,4 @@
-# Russian Grocery Chain Seasonal Sales Analysis & Inventory Optimization (ex-X5 Retail Group)
+# Russian Grocery Chain Seasonal Sales Analysis & Inventory Optimization
 
 *Analysis delivered: April 2025 (8 months ago)*
 
